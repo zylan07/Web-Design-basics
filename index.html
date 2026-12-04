@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Foundational HTML5, CSS3, and vanilla JavaScript concepts demonstrated in a responsive reference page.">
+  <title>Professional HTML Concepts Demo</title>
+  <link rel="icon" href="assets/images/icon.jpeg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="progress" id="progress" role="progressbar" aria-label="Page scroll progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+
+  <nav aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>HTML DEMO</span>
+      </a>
+      <div class="nav-controls">
+        <div class="nav-links" id="navLinks">
+          <a href="#stats">Stats</a>
+          <a href="#features">Features</a>
+          <a href="#media">Media</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#demo">Demo</a>
+          <a href="#code">Code</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Switch to light mode"
+          aria-pressed="false"
+          title="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="navLinks"
+          aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <button
+    class="back-to-top"
+    id="backToTop"
+    type="button"
+    aria-label="Back to top"
+    title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <header id="top">
+    <h1 aria-label="Professional HTML">
+      <span aria-hidden="true">P</span><span aria-hidden="true">r</span><span aria-hidden="true">o</span><span aria-hidden="true">f</span><span aria-hidden="true">e</span><span aria-hidden="true">s</span><span aria-hidden="true">s</span><span aria-hidden="true">i</span><span aria-hidden="true">o</span><span aria-hidden="true">n</span><span aria-hidden="true">a</span><span aria-hidden="true">l</span><span aria-hidden="true">&nbsp;</span><span aria-hidden="true">H</span><span aria-hidden="true">T</span><span aria-hidden="true">M</span><span aria-hidden="true">L</span>
+    </h1>
+    <p>Foundational HTML5, CSS3, and vanilla JavaScript concepts organized into an accessible, themeable single-page reference with responsive layouts, interactive controls, and clean semantic structure.</p>
+    <div class="cta-buttons">
+      <a href="#demo" class="btn btn-primary">
+        Try Interactive Demo
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </a>
+      <a href="#contact" class="btn btn-secondary">
+        Get in Touch
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section id="stats">
+      <h2>Performance Metrics</h2>
+      <p>Animated counters triggered once via IntersectionObserver when the section enters view</p>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-number" data-target="99">0</span>
+          <span class="stat-label">Performance Score</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="100">0</span>
+          <span class="stat-label">Accessibility</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="2500">0</span>
+          <span class="stat-label">Lines of Code</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="15">0</span>
+          <span class="stat-label">Components</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2>Feature System</h2>
+      <p>Core web design building blocks organized using CSS Grid and reusable tokens</p>
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </span>
+          <div class="feature-title">Semantic HTML Architecture</div>
+          <p class="feature-desc">Clean, accessible markup using native landmark elements</p>
+        </div>
+        <div class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+            </svg>
+          </span>
+          <div class="feature-title">Scroll-Based Reveal</div>
+          <p class="feature-desc">IntersectionObserver transitions as each section enters view</p>
+        </div>
+        <div class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+              <path d="M9 12l2 2 4-4"></path>
+            </svg>
+          </span>
+          <div class="feature-title">Micro-Interaction Feedback</div>
+          <p class="feature-desc">Subtle hover elevation, focus rings, and click states</p>
+        </div>
+        <div class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 8v4l3 3"></path>
+            </svg>
+          </span>
+          <div class="feature-title">Accessible Motion Design</div>
+          <p class="feature-desc">Respects user preferences for reduced motion</p>
+        </div>
+        <div class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="M4.93 4.93l1.41 1.41"></path>
+              <path d="M17.66 17.66l1.41 1.41"></path>
+            </svg>
+          </span>
+          <div class="feature-title">Dark/Light Theme Toggle</div>
+          <p class="feature-desc">CSS custom property switching persisted in localStorage</p>
+        </div>
+        <div class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+          </span>
+          <div class="feature-title">Performance-Optimized CSS</div>
+          <p class="feature-desc">Transform and opacity animations paired with requestAnimationFrame</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="media">
+      <h2>Responsive Media</h2>
+      <p>Semantic figure elements demonstrating responsive aspect-ratio framing and descriptive alt attributes</p>
+      <div class="media-grid">
+        <figure class="media-card">
+          <div class="media-frame">
+            <img src="assets/images/main.jpeg" alt="Sunlit alpine mountain peaks rising above mist at dusk" loading="lazy" width="435" height="266">
+          </div>
+          <figcaption>
+            <strong>Landscape Photography</strong>
+            Cover-fit hero photograph framed at a consistent 3:2 ratio
+          </figcaption>
+        </figure>
+        <figure class="media-card">
+          <div class="media-frame">
+            <img src="assets/images/main1.jpeg" alt="Line-art pattern of educational icons including rulers, globes, notebooks, and flasks" loading="lazy" width="396" height="283">
+          </div>
+          <figcaption>
+            <strong>Illustration Pattern</strong>
+            Clean repeating line-art texture for educational backdrops
+          </figcaption>
+        </figure>
+        <figure class="media-card">
+          <div class="media-frame media-frame--contain">
+            <img src="assets/images/icon.jpeg" alt="WebDesign green emblem centered above bold black lettering" loading="lazy" width="414" height="270">
+          </div>
+          <figcaption>
+            <strong>Site Identity Mark</strong>
+            Contain-fit brand graphic also linked as the browser tab icon
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="architecture">
+      <h2>Technology Architecture</h2>
+      <p>Structured HTML table linking core web technologies to reference documentation</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Technology</th>
+              <th scope="col">Role</th>
+              <th scope="col">Documentation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>HTML5</td>
+              <td>Semantic Markup and Landmarks</td>
+              <td>
+                <a class="table-link" href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer" aria-label="Learn more about HTML5">
+                  Reference
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td>CSS3</td>
+              <td>Grid Layout, Tokens, and Motion</td>
+              <td>
+                <a class="table-link" href="https://www.w3schools.com/css/" target="_blank" rel="noopener noreferrer" aria-label="Learn more about CSS3">
+                  Reference
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <td>JavaScript</td>
+              <td>DOM State, Observers, and Events</td>
+              <td>
+                <a class="table-link" href="https://www.geeksforgeeks.org/javascript/" target="_blank" rel="noopener noreferrer" aria-label="Learn more about JavaScript">
+                  Reference
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="demo">
+      <h2>Interactive Demo</h2>
+      <p>Experience real-time DOM updates triggered by clean event listeners</p>
+      <div class="demo-container">
+        <div class="demo-controls">
+          <button type="button" class="demo-btn" data-demo-action="greeting">Show Greeting</button>
+          <button type="button" class="demo-btn" data-demo-action="time">Show Time</button>
+          <button type="button" class="demo-btn" data-demo-action="random">Random Number</button>
+          <button type="button" class="demo-btn" data-demo-action="clear">Clear</button>
+        </div>
+        <div class="demo-output" id="demoOutput" aria-live="polite">
+          Click a button above to run an example.
+        </div>
+      </div>
+    </section>
+
+    <section id="code">
+      <h2>Code Pattern</h2>
+      <p>Clean, semantic HTML snippet paired with Clipboard API copy feedback</p>
+      <div class="code-header">
+        <span class="code-lang">HTML</span>
+        <button type="button" class="copy-btn" id="copyCodeBtn">Copy Code</button>
+      </div>
+      <pre><code id="codeBlock">&lt;section&gt;
+  &lt;h2&gt;Semantic HTML&lt;/h2&gt;
+  &lt;p&gt;Accessible markup with smooth motion&lt;/p&gt;
+  &lt;button class="btn btn-primary"&gt;
+    Get Started
+  &lt;/button&gt;
+&lt;/section&gt;</code></pre>
+    </section>
+
+    <section id="contact">
+      <h2>Get in Touch</h2>
+      <p>Accessible form layout demonstrating client-side validation and simulated submission state</p>
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="name">Name *</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            placeholder="John Doe"
+            aria-required="true">
+        </div>
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="john@example.com"
+            aria-required="true">
+        </div>
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea
+            id="message"
+            name="message"
+            required
+            placeholder="Tell us about your project..."
+            aria-required="true"></textarea>
+        </div>
+        <button type="submit" class="form-submit" id="submitBtn">
+          Send Message
+        </button>
+        <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><strong>Built with foundational frontend standards</strong></p>
+    <p>Semantic HTML | Modern CSS | Vanilla JavaScript</p>
+    <div class="footer-links">
+      <a href="#features">Features</a>
+      <a href="#media">Media</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p class="footer-copy">
+      Copyright 2025 Professional HTML Demo. All rights reserved.
+    </p>
+  </footer>
+
+  <div id="srAnnouncer" class="sr-only" role="status" aria-live="polite"></div>
+
+</body>
+</html>
