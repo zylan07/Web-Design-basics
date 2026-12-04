@@ -9,7 +9,7 @@ A clean, responsive single-page reference covering foundational HTML5, CSS3, and
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat&logo=githubpages&logoColor=white)
 ![MIT License](https://img.shields.io/badge/License-MIT-10b981?style=flat)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20Site-059669?style=flat)](https://zylan07.github.io/web-design-basics/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20Site-059669?style=flat)](https://zylan07.github.io/Web-Design-basics/)
 
 </div>
 
@@ -57,7 +57,7 @@ A clean, responsive single-page reference covering foundational HTML5, CSS3, and
 ## Project Structure
 
 ```text
-web-design-basics/
+Web-Design-basics/
 ├── assets/
 │   ├── css/
 │   │   └── style.css
@@ -80,8 +80,8 @@ web-design-basics/
 
 1. Clone the repository and move into the project directory:
    ```bash
-   git clone https://github.com/zylan07/web-design-basics.git
-   cd web-design-basics
+   git clone https://github.com/zylan07/Web-Design-basics.git
+   cd Web-Design-basics
    ```
 2. Start a static HTTP server from the root directory:
    ```bash
